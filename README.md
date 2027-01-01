@@ -20,7 +20,7 @@ An interactive, front-end web experience for **Elysian Expresso** (*Sip • Rela
 📸 Preview
 <img width="935" height="429" alt="image" src="https://github.com/user-attachments/assets/734a21c1-e65c-4629-be4e-85ab59f47ea0" />
 
-<img width="866" height="386" alt="image" src="https://github.com/user-attachments/assets/60e88c64-2310-44e2-ba97-e283462d65dc" />
+<img width="875" height="394" alt="image" src="https://github.com/user-attachments/assets/6f9d343a-6513-4045-99b9-90ae3383bb8e" />
 
 <img width="812" height="386" alt="image" src="https://github.com/user-attachments/assets/1e81c4c7-ef99-446d-ae06-2915d825c72f" />
 
